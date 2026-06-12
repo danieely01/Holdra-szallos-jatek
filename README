@@ -2,6 +2,8 @@
 
 Egy klasszikus, 2D-s fizika-alapú ügyességi játék, amelyben egy űrhajóval kell biztonságosan landolni a véletlenszerűen generált, egyenetlen terepen. A játék C++ nyelven, a `genv` (Graphics Environment) grafikus könyvtár segítségével készült.
 
+![Játékmenet](holdra_szallas.PNG)
+
 ## Játékmenet és Funkciók
 * **Fizikai szimuláció:** A játék valós időben számolja a gravitációt, az űrhajó dőlésszögéből adódó gyorsulásvektorokat és az üzemanyag-fogyasztást.
 * **Procedurális terepgenerálás:** A hegyoldal és a leszállópálya minden indításkor dinamikusan, véletlenszerűen jön létre, garantálva legalább egy sík landolási zónát.
